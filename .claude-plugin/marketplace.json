@@ -1,0 +1,14 @@
+{
+  "name": "study-site-kit",
+  "description": "Claude skills for building study sites from lecture PDFs.",
+  "owner": {
+    "name": "iit-se-study-hub"
+  },
+  "plugins": [
+    {
+      "name": "study-site-kit",
+      "source": "./plugins/study-site-kit",
+      "description": "Skills that turn lecture PDFs into a Rehearsal-style study site and deploy it to Vercel."
+    }
+  ]
+}

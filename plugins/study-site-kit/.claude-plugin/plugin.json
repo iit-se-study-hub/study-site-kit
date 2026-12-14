@@ -1,0 +1,17 @@
+{
+  "name": "study-site-kit",
+  "version": "0.1.0",
+  "description": "Build Rehearsal-style study sites (lessons, drill, glossary, slide viewer, Sinhala mode) from lecture PDFs, using CP Rehearsal or FM Rehearsal as the engine.",
+  "keywords": [
+    "study",
+    "revision",
+    "lecture",
+    "pdf",
+    "vercel",
+    "iit"
+  ],
+  "author": {
+    "name": "iit-se-study-hub"
+  },
+  "license": "MIT"
+}
